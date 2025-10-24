@@ -1,0 +1,68 @@
+# DevAll Configuration
+# Generated for fullstack-graphql-app
+# 
+
+# Project metadata
+name: "fullstack-graphql-app"
+emoji: "🚀"
+theme: "dark"
+
+# Dashboard configuration
+dashboard:
+  port: 7777
+  openBrowser: true
+
+# Development services
+services:
+  - id: "service-1"
+    name: "Development Server"
+    command: "npm"
+    args: ["run", "dev"]
+    cwd: "."
+    port: 3000
+    stealPort: true
+    autostart: true
+    color: "#3b82f6"
+    watchFiles: true
+
+  - id: "service-2"
+    name: "Build"
+    command: "npm"
+    args: ["run", "build"]
+    cwd: "."
+    autostart: false
+    background: true
+    color: "#f59e0b"
+
+  - id: "service-3"
+    name: "Tests"
+    command: "npm"
+    args: ["run", "test"]
+    cwd: "."
+    autostart: false
+    background: true
+    color: "#8b5cf6"
+
+  - id: "service-4"
+    name: "Test Watch"
+    command: "npm"
+    args: ["run", "test:watch"]
+    cwd: "."
+    autostart: false
+    color: "#8b5cf6"
+
+  - id: "service-5"
+    name: "Linter"
+    command: "npm"
+    args: ["run", "lint"]
+    cwd: "."
+    autostart: false
+    background: true
+    color: "#ef4444"
+
+# Plugins (optional)
+plugins: []
+
+# Environment variables (optional)
+# env:
+#   NODE_ENV: development
